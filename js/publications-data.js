@@ -52,7 +52,7 @@ const publicationsData = [
     authors_zh: 'Ku, I., Yeh, C-Y.*, Heo, Y-C., Yuyama, A. and Kim, D. （*通訊作者）',
     authors_en: 'Ku, I., Yeh, C-Y.*, Heo, Y-C., Yuyama, A. and Kim, D. (*Corresponding author)',
     venue_zh: 'Journal of East Asian Studies', venue_en: 'Journal of East Asian Studies',
-    vol: '1–26',
+    vol: '26(3): 290–315',
     link: { type: 'doi', url: 'https://doi.org/10.1017/jea.2026.10033' },
     badge: 'SSCI',
     metrics: { if: '1.6', rank: 'Q1 Area Studies', year: 2024 } },
