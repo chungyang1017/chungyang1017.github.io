@@ -350,7 +350,7 @@ const courseData = [
       { n: '十二', date: '12/1', topic: '中年期：健康的生命歷程、失業風險與社會保險', href: 'teaching/life-course/week12-midlife.html', tag: '→ 互動講義' },
       { n: '十三', date: '12/8', topic: '老年期（一）：退休轉型、年金制度與老年經濟安全', href: 'teaching/life-course/week13-retirement-pensions.html', tag: '→ 互動講義' },
       { n: '十四', date: '12/15', topic: '老年期（二）：老化、長期照顧與家庭照顧責任', href: 'teaching/life-course/week14-long-term-care.html', tag: '→ 互動講義' },
-      { n: '十五', date: '12/22', topic: '不平等的累積：累積優勢／劣勢、貧窮動態與性別化的生命歷程' },
+      { n: '十五', date: '12/22', topic: '不平等的累積：累積優勢／劣勢、貧窮動態與性別化的生命歷程', href: 'teaching/life-course/week15-cumulative-inequality.html', tag: '→ 互動講義' },
       { n: '十六', date: '12/29', topic: '世代與世代正義：代間移轉、世代契約與壓縮現代性下的生命歷程' },
       { n: '十七', date: '1/5', topic: '跨國比較與課程總結、期末報告' },
       { n: '十八', date: '1/12', topic: '彈性週（不上課）', off: true }
@@ -370,7 +370,7 @@ const courseData = [
       { n: '12', date: '12/1', topic: 'Midlife: the health life course, unemployment risk and social insurance', href: 'teaching/life-course/week12-midlife.html', tag: '→ Interactive' },
       { n: '13', date: '12/8', topic: 'Later life (I): the retirement transition, pensions and old-age income security', href: 'teaching/life-course/week13-retirement-pensions.html', tag: '→ Interactive' },
       { n: '14', date: '12/15', topic: 'Later life (II): ageing, long-term care and family care responsibilities', href: 'teaching/life-course/week14-long-term-care.html', tag: '→ Interactive' },
-      { n: '15', date: '12/22', topic: 'Cumulative inequality: cumulative advantage/disadvantage, poverty dynamics and the gendered life course' },
+      { n: '15', date: '12/22', topic: 'Cumulative inequality: cumulative advantage/disadvantage, poverty dynamics and the gendered life course', href: 'teaching/life-course/week15-cumulative-inequality.html', tag: '→ Interactive' },
       { n: '16', date: '12/29', topic: 'Generations and intergenerational justice: transfers between generations, the generational contract, and the life course under compressed modernity' },
       { n: '17', date: '1/5', topic: 'Cross-national comparison and course conclusion; final presentations' },
       { n: '18', date: '1/12', topic: 'Reading week (no class)', off: true }
